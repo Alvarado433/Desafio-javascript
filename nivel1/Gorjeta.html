@@ -1,0 +1,15 @@
+<script>
+  // Lê o valor total da conta
+  let valorConta = parseFloat(prompt("Digite o valor total da conta:"));
+
+  // Calcula 10% de gorjeta
+  let gorjeta = valorConta * 0.1;
+
+  // Exibe o valor da gorjeta
+  alert(`A gorjeta de 10% é: R$ ${gorjeta.toFixed(2)}`);
+
+  (setTimeout(() => {
+    window.location.href = "Area.html";
+  }),
+    3000);
+</script>

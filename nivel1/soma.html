@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mensagem</title>
+</head>
+<body>
+    <p id="resultado"></p>
+    <script>
+        const n1 = prompt("Digite um numero:");
+        const n2 = prompt("Digite outro numero:");
+        const soma = parseFloat(n1) + parseFloat(n2);
+        const usuario = document.getElementById("resultado");
+        usuario.textContent = `A soma dos números é: ${soma}`;
+
+        setTimeout(() => {
+            window.location.href = "calculadora.html";
+        }), 3000;
+    </script>
+</body>
+</html>

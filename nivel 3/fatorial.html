@@ -1,0 +1,19 @@
+<script>
+    /*
+    Fatorial Simples:
+    Receba um número e calcule o seu fatorial (Ex: 5! = 5×4×3×2×1).
+    */
+
+    let numero = parseInt(prompt("Digite um número para calcular o fatorial:"));
+    let fatorial = 1;
+
+    if (numero < 0) {
+        alert("Fatorial não existe para números negativos.");
+    } else {
+        for (let i = numero; i > 1; i--) {
+            fatorial *= i;
+        }
+
+        alert("O fatorial de " + numero + " é: " + fatorial);
+    }
+</script>

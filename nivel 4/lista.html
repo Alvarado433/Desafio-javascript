@@ -1,0 +1,19 @@
+<script>
+    /*
+    21. Lista de Compras:
+    Crie um array com 3 frutas. Peça ao usuário para adicionar
+    uma quarta fruta e exiba a lista completa no console.
+    */
+
+    let frutas = ["Maçã", "Banana", "Laranja"];
+
+    let novaFruta = prompt("Digite uma fruta para adicionar à lista:");
+
+    frutas.push(novaFruta);
+
+    console.log("Lista completa de frutas:");
+    
+    for (let i = 0; i < frutas.length; i++) {
+        console.log((i + 1) + " - " + frutas[i]);
+    }
+</script>

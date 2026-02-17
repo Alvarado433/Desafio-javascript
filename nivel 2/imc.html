@@ -1,0 +1,24 @@
+<script>
+    /*
+     * Calculadora de IMC:
+     * Recebe peso e altura
+     * Calcula o IMC usando a fórmula: peso / (altura * altura)
+     * Se o IMC for maior que 25, exibe "Acima do peso"
+     */
+
+    // Recebe o peso do usuário (em kg)
+    let peso = Number(prompt("Digite seu peso (em kg):"));
+
+    // Recebe a altura do usuário (em metros)
+    let altura = Number(prompt("Digite sua altura (em metros):"));
+
+    let imc = peso / (altura * altura);
+
+    // O símbolo ">" significa "maior que"
+    // Aqui estamos verificando se o IMC é maior que 25
+    if (imc > 25) {
+        alert("IMC: " + imc.toFixed(2) + "\nAcima do peso");
+    } else {
+        alert("IMC: " + imc.toFixed(2) + "\nPeso dentro do normal");
+    }
+</script>

@@ -1,0 +1,21 @@
+<script>
+    /*
+    Desconto de Compra:
+    Se o valor de uma compra for maior que R$ 100,00,
+    aplique um desconto de 10%. Exiba o valor final.
+    */
+
+    let valorCompra = parseFloat(prompt("Digite o valor da compra:"));
+    let valorFinal;
+
+    if (valorCompra > 100) {
+        let desconto = valorCompra * 0.10;
+        valorFinal = valorCompra - desconto;
+        alert("Você recebeu 10% de desconto!");
+    } else {
+        valorFinal = valorCompra;
+        alert("Não houve desconto.");
+    }
+
+    alert("Valor final da compra: R$ " + valorFinal.toFixed(2));
+</script>

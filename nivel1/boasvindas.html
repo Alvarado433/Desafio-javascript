@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mensagem</title>
+</head>
+<body>
+    <p id="resultado"></p>
+    <script>
+        const nome = prompt("Digite seu nome:");
+        const usuario = document.getElementById("resultado");
+        usuario.textContent = `Olá, ${nome}! Bem-vindo ao curso de progamaçao!`;
+
+        setTimeout(() => {
+            window.location.href = "soma.html";
+        }), 3000;
+    </script>
+</body>
+</html>
